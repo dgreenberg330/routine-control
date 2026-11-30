@@ -13,4 +13,6 @@ Dec 25 (Fri): Christmas, cancel perplexity
 Dec 31 (Thu): New Year's Eve
 
 Jan 3 (Sun): Eagles @ 49ers 8:20 PM
+Jan 9 (Sat): Liam and Nicole engagement party 2:00 PM
 Jan 27 (Wed): Media conference
+
