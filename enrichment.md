@@ -1,4 +1,4 @@
-VIRTUE THIS WEEK: (not set) — week of Mon Nov 30 – Sun Dec 6; awaiting Telegram reply. Previous: Love (Nov 23–29).
+VIRTUE THIS WEEK: Industry — week of Mon Nov 30 – Sun Dec 6 (set via Telegram 12/2, update 108204005). Previous: Love (Nov 23–29).
 TRAVEL LOCATION: (none) — Newton, MA trip ended Nov 29; cleared 11/30.
 EVENTS FORMAT (set via Telegram 8/24, update 108203929): List events as bullets grouped by TODAY (with day) / This week / Next month, each line as "• Day Mon DD — event time". Example:
   4) EVENTS

@@ -1,4 +1,3 @@
-Dec 1 (Tue): Quantum conference
 Dec 5 (Sat): Hannukah, Here There Are Blueberries 7:00 PM
 Dec 6 (Sun): Eagles 4:05 PM
 Dec 9 (Wed): Headshots (wear suit)
