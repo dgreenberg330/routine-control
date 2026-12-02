@@ -4,3 +4,4 @@ EVENING NOTES:
 - VET dropped from Friday bear-case rotation — no longer in portfolio (per 8/8 Telegram). Eligible holdings going forward: CME, SRAD, LULU, QXO, PFE, UPS, NWL.
 - BKNG added to portfolio (per 10/6 Telegram) — now eligible for Friday bear-case rotation. Eligible holdings: CME, SRAD, LULU, QXO, PFE, UPS, NWL, BKNG.
 - TKO added to portfolio (per 10/24 Telegram) — now eligible for Friday bear-case rotation. Eligible holdings: CME, SRAD, LULU, QXO, PFE, UPS, NWL, BKNG, TKO.
+- NWL and PFE dropped from Friday bear-case rotation — sold (per 12/2 Telegram). Eligible holdings: CME, SRAD, LULU, QXO, UPS, BKNG, TKO.
