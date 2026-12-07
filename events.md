@@ -1,16 +1,15 @@
-Dec 6 (Sun): Eagles 4:05 PM
-Dec 9 (Wed): Headshots (wear suit)
-Dec 10 (Thu): Headshots (wear suit)
-Dec 12 (Sat): Dad bday
-Dec 13 (Sun): Eagles 1:00 PM
-Dec 16 (Wed): Work holiday party 5:30 PM
-Dec 17 (Thu): Dan bday
-Dec 19 (Sat): Eagles 5:00 PM
-Dec 24 (Thu): Christmas Eve, Eagles 8:15 PM
-Dec 25 (Fri): Christmas, Sixers vs Lakers 5:00 PM, cancel perplexity
-Dec 31 (Thu): New Year's Eve
+Wed Dec 9: Headshots (wear suit)
+Thu Dec 10: Headshots (wear suit)
+Sat Dec 12: Dad bday
+Sun Dec 13: Eagles 1:00 PM
+Wed Dec 16: Work holiday party 5:30 PM
+Thu Dec 17: Dan bday
+Sat Dec 19: Eagles 5:00 PM
+Thu Dec 24: Christmas Eve, Eagles 8:15 PM
+Fri Dec 25: Christmas, Sixers vs Lakers 5:00 PM, cancel perplexity
+Thu Dec 31: New Year's Eve
 
-Jan 3 (Sun): Eagles @ 49ers 8:20 PM
-Jan 6 (Wed): Sixers vs Thunder 7:30 PM
-Jan 9 (Sat): Liam and Nicole engagement party 2:00 PM
-Jan 27 (Wed): Media conference
+Sun Jan 3: Eagles @ 49ers 8:20 PM
+Wed Jan 6: Sixers vs Thunder 7:30 PM
+Sat Jan 9: Liam and Nicole engagement party 2:00 PM
+Wed Jan 27: Media conference
