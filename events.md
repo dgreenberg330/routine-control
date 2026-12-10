@@ -1,4 +1,3 @@
-Wed Dec 9: Headshots (wear suit)
 Thu Dec 10: Headshots (wear suit)
 Sat Dec 12: Dad bday
 Sun Dec 13: Eagles 1:00 PM
