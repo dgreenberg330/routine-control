@@ -1,4 +1,3 @@
-Thu Dec 10: Headshots (wear suit)
 Sat Dec 12: Dad bday
 Sun Dec 13: Eagles 1:00 PM
 Wed Dec 16: Work holiday party 5:30 PM
