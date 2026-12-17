@@ -1,4 +1,3 @@
-Wed Dec 16: Work holiday party 5:30 PM
 Thu Dec 17: Dan bday
 Sat Dec 19: Eagles 5:00 PM
 Thu Dec 24: Christmas Eve, Eagles 8:15 PM
