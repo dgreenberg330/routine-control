@@ -1,4 +1,3 @@
-Thu Dec 17: Dan bday
 Sat Dec 19: Eagles 5:00 PM
 Thu Dec 24: Christmas Eve, Eagles 8:15 PM
 Fri Dec 25: Christmas, Sixers vs Lakers 5:00 PM, cancel perplexity
