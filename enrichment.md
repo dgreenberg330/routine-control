@@ -1,4 +1,4 @@
-VIRTUE THIS WEEK: Mindfulness — week of Mon Dec 14 – Sun Dec 20 (set via Telegram 12/15, update 108204013). Previous: Silence (Dec 7–13).
+VIRTUE THIS WEEK: Love — week of Mon Dec 21 – Sun Dec 27 (set via Telegram 12/22, update 108204015). Previous: Mindfulness (Dec 14–20).
 TRAVEL LOCATION: (none) — Newton, MA trip ended Nov 29; cleared 11/30.
 EVENTS FORMAT (set via Telegram 8/24, update 108203929): List events as bullets grouped by TODAY (with day) / This week / Next month, each line as "• Day Mon DD — event time". Example:
   4) EVENTS
