@@ -6,5 +6,4 @@ Sun Jan 3: Eagles @ 49ers 8:20 PM
 Wed Jan 6: Sixers vs Thunder 7:30 PM
 Sat Jan 9: Liam and Nicole engagement party 2:00 PM
 Mon Jan 18: Dentist appt 10:10 AM
-Tue Jan 19: Dr appt 9:30 AM
 Wed Jan 27: Media conference
