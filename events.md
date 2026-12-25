@@ -1,4 +1,3 @@
-Thu Dec 24: Christmas Eve, Eagles 8:15 PM
 Fri Dec 25: Christmas, Sixers vs Lakers 5:00 PM, cancel perplexity
 Thu Dec 31: New Year's Eve
 
